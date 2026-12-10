@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSphere | Full-Stack Web Capstone (Task 5)</title>
+    <meta name="description" content="Modular E-commerce Product Catalog with Client-Side Routing and State Persistence.">
+    <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-inner">
+            <a href="#/" class="brand" data-link>Shop<span>Sphere</span></a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#/" class="nav-link" data-route="/">Home</a>
+                <a href="#/products" class="nav-link" data-route="/products">Products</a>
+                <a href="#/about" class="nav-link" data-route="/about">Architecture</a>
+                <a href="#/cart" class="nav-link cart-pill" data-route="/cart">
+                    Cart (<span id="nav-cart-count">0</span>)
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="app-root" class="main-container" aria-live="polite"></main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 ShopSphere Capstone Project &bull; Task 5: Full-Stack Deployment &amp; Architecture</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
